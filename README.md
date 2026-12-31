@@ -21,3 +21,13 @@ A relaxing, single-file Bengali endless runner browser game featuring witty Beng
 ## Run Locally
 
 Open `index.html` directly in any modern web browser.
+
+## Build Android APK
+
+This repository includes a GitHub Actions workflow ([`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml)) that wraps `index.html` with Capacitor 8 and builds an installable Android debug APK (`indur-dour-debug.apk`).
+
+1. Push changes to `main`, or go to **Actions → Build Android APK → Run workflow**.
+2. Wait for the build to complete.
+3. Download the **`indur-dour-debug-apk`** artifact and install `indur-dour-debug.apk` on your Android device (Android 7.0+).
+
+Note: GitHub Pages continues to serve `index.html` directly from the repository root.
